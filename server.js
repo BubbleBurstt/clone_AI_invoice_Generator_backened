@@ -1,4 +1,11 @@
 require("dotenv").config();
+const dns = require("dns");
+
+// ONLY set custom DNS if running locally and explicitly asked via .env
+if (process.env.NODE_ENV === "development" && process.env.LOCAL_DNS) {
+  dns.setServers([process.env.LOCAL_DNS]);
+}
+
 const express = require("express");
 const cors = require("cors");
 const path = require("path");

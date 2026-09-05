@@ -1,2 +1,60 @@
-node_modules/
+# =========================================================================
+# SYSTEM & ENVIRONMENT DEFAULTS (CRITICAL)
+# =========================================================================
+# Local environment variables containing private API keys, database passwords
 .env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Heavy dependency folders generated during installation (already tracked locally)
+node_modules/
+jspm_packages/
+
+# System-specific cache files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# =========================================================================
+# DEVELOPMENT & RUNTIME CACHES
+# =========================================================================
+# Process managers and logger files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.eslintcache
+
+# Nodemon development configuration dumps
+nodemon.json
+
+# Local database dumps or SQLite runtime files
+*.db
+*.sqlite
+
+# =========================================================================
+# USER-SPECIFIC CONFIGURATIONS (IDE / TEXT EDITORS)
+# =========================================================================
+# VS Code workspaces and layout memory
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+# JetBrains IDE folder (WebStorm, IntelliJ, etc.)
+.idea/
+
+# Visual Studio files
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
