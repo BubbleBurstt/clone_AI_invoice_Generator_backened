@@ -35,7 +35,7 @@ const invoiceSchema = new mongoose.Schema(
     items: [itemSchema],
     notes: { type: String },
     paymentTerms: { type: String, default: "Net 15" },
-    status: { type: String, enum: [Paid, Unpaid], default: "Unpaid" },
+    status: { type: String, enum: ["Paid", "Unpaid"], default: "Unpaid" },
     subtotal: Number,
     taxTotal: Number,
     total: Number,
